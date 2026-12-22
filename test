@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore TN - Aesthetic Edition</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --ice-silver: #DDE3E8;
+            --deep-aubergine: #3A0F34;
+            --marigold: #EAAA00;
+            --bg-color: #f4f6f8;
+            --card-bg: #ffffff;
+            --text-main: #2b2b2b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        /* --- NAVBAR --- */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: rgba(244, 246, 248, 0.9);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid rgba(58, 15, 52, 0.1);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--deep-aubergine);
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: var(--marigold);
+        }
+
+        nav a {
+            color: var(--deep-aubergine);
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--marigold);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, var(--ice-silver), #ffffff);
+            border-bottom: 1px solid rgba(58, 15, 52, 0.08);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 16px;
+            background: var(--deep-aubergine);
+            color: #ffffff;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            color: var(--deep-aubergine);
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            font-style: italic;
+            color: var(--marigold);
+        }
+
+        .hero p {
+            color: #555;
+            max-width: 550px;
+            margin: 0 auto 35px;
+            font-size: 1.05rem;
+        }
+
+        .btn-gold {
+            display: inline-block;
+            padding: 14px 35px;
+            background: var(--marigold);
+            color: var(--deep-aubergine);
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(234, 170, 0, 0.3);
+            transition: 0.3s;
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-3px);
+            background: #d69b00;
+        }
+
+        /* --- PRODUITS SECTION --- */
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.3rem;
+            color: var(--deep-aubergine);
+            margin: 70px 0 40px;
+        }
+
+        .produits {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 0 8% 80px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid rgba(58, 15, 52, 0.08);
+            border-radius: 16px;
+            width: 300px;
+            padding: 25px;
+            text-align: center;
+            transition: 0.35s ease;
+            box-shadow: 0 10px 30px rgba(58, 15, 52, 0.03);
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: var(--marigold);
+            box-shadow: 0 15px 35px rgba(58, 15, 52, 0.08);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            background: var(--ice-silver);
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            color: var(--deep-aubergine);
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .card .desc {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .prix {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--deep-aubergine);
+            margin-bottom: 20px;
+        }
+
+        .card button {
+            width: 100%;
+            padding: 12px;
+            background: var(--deep-aubergine);
+            border: none;
+            color: #fff;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .card button:hover {
+            background: var(--marigold);
+            color: var(--deep-aubergine);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: var(--deep-aubergine);
+            color: var(--ice-silver);
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.9rem;
+        }
+
+        footer span {
+            color: var(--marigold);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">Tech<span>Store</span></div>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#produits">Collection</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="accueil" class="hero">
+        <div class="badge">Nouvelle Collection</div>
+        <h1>Performance is a <span>New Power</span></h1>
+        <p>A7sen matérial gaming w setup b des standards w design elegant yatamayez 3al 1kol.</p>
+        <a href="#produits" class="btn-gold">Explorer le Catalogue</a>
+    </section>
+
+    <!-- PRODUITS -->
+    <h2 id="produits" class="section-title">Featured Pieces</h2>
+    <section class="produits">
+        
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=600&q=80" alt="Clavier RGB">
+            <h3>Clavier Mécanique</h3>
+            <p class="desc">Design épuré w switches ultra-rapides.</p>
+            <div class="prix">145 DT</div>
+            <button onclick="alert('Clavier tzed lel panier!')">Ajouter au Panier</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=600&q=80" alt="Souris Gaming">
+            <h3>Souris Wireless Pro</h3>
+            <p class="desc">Precision maximale w poids plume.</p>
+            <div class="prix">110 DT</div>
+            <button onclick="alert('Souris tzedet lel panier!')">Ajouter au Panier</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=600&q=80" alt="Casque Gamer">
+            <h3>Casque Studio 7.1</h3>
+            <p class="desc">Confort absolu w son immersive.</p>
+            <div class="prix">130 DT</div>
+            <button onclick="alert('Casque tzed lel panier!')">Ajouter au Panier</button>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <p>Contact : <span>contact@techstore.tn</span> | Tél : <span>+216 20 000 000</span></p>
+        <p style="margin-top: 10px; opacity: 0.7;">© 2026 TechStore TN - All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

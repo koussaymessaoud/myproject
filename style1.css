@@ -1,0 +1,98 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+header {
+    text-align: center;
+    background-color: #e05a5a; /* Couleur rouge/corail de la Figure 1 */
+    color: white;
+    padding-top: 10px;
+}
+header h1 {
+    margin: 0;
+    padding: 10px 0;
+    color: #222;
+    font-size: 1.5em;
+}
+nav {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 8px 0;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    display: inline-block;
+    font-size: 0.9em;
+}
+nav:hover, nav a:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+.banniere img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+main {
+    width: 65%;
+    padding: 20px;
+}
+.album {
+    display: inline-block;
+    width: 30%;
+    vertical-align: top;
+    margin-right: 2%;
+}
+.album img {
+    width: 100%;
+    height: auto;
+}
+#mes-achats {
+    position: fixed;
+    bottom: 0;
+    right: 10px;
+    width: 30%;
+    margin-bottom: 35px;
+    padding: 10px 0px 0px 0px; /* Supérieur 10px, droite/gauche/bas 0px */
+    border: 1px solid #999;
+    background-color: white;
+    border-collapse: collapse;
+}
+
+#mes-achats th, #mes-achats td {
+    padding: 8px;
+    text-align: left;
+}
+
+.titre-table {
+    font-weight: bold;
+    font-size: 1.1em;
+}
+.entete-colonnes th {
+    border-bottom: 1px solid #333;
+}
+tfoot tr {
+    border-top: 1px solid #ccc;
+}
+.total-label {
+    font-weight: bold;
+    text-align: center !important;
+}
+.prix-total {
+    color: #333;
+    font-size: 1.1em;
+}
+.btn-acheter {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    /* Marge : haut 20px, droite auto, bas auto, gauche 30px */
+    margin: 20px auto auto 30px;
+    display: block;
+}

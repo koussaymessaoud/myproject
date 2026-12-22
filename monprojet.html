@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore TN - Gaming & Hardware</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #090b10;
+            color: #e2e8f0;
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* --- NAVBAR --- */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: rgba(9, 11, 16, 0.85);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid rgba(0, 243, 255, 0.15);
+        }
+
+        .logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: #fff;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            background: linear-gradient(90deg, #00f3ff, #bc13fe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00f3ff;
+            text-shadow: 0 0 10px rgba(0, 243, 255, 0.6);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            text-align: center;
+            padding: 110px 20px;
+            background: radial-gradient(circle at top center, rgba(188, 19, 254, 0.18), transparent 60%),
+                        radial-gradient(circle at bottom right, rgba(0, 243, 255, 0.12), transparent 50%);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 16px;
+            background: rgba(0, 243, 255, 0.1);
+            border: 1px solid #00f3ff;
+            color: #00f3ff;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .hero h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 3rem;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            color: #00f3ff;
+            text-shadow: 0 0 20px rgba(0, 243, 255, 0.4);
+        }
+
+        .hero p {
+            color: #94a3b8;
+            max-width: 600px;
+            margin: 0 auto 35px;
+            font-size: 1.05rem;
+        }
+
+        .btn-neon {
+            display: inline-block;
+            padding: 14px 35px;
+            background: linear-gradient(90deg, #00f3ff, #bc13fe);
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(188, 19, 254, 0.4);
+            transition: 0.3s;
+        }
+
+        .btn-neon:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 30px rgba(0, 243, 255, 0.7);
+        }
+
+        /* --- PRODUITS SECTION --- */
+        .section-title {
+            text-align: center;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2rem;
+            margin: 70px 0 40px;
+        }
+
+        .section-title span {
+            color: #bc13fe;
+        }
+
+        .produits {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 0 8% 80px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #121622;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            width: 300px;
+            padding: 25px;
+            text-align: center;
+            transition: 0.35s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #00f3ff;
+            box-shadow: 0 10px 30px rgba(0, 243, 255, 0.15);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            background: #1a2030;
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+            color: #fff;
+        }
+
+        .card .desc {
+            font-size: 0.85rem;
+            color: #94a3b8;
+            margin-bottom: 15px;
+        }
+
+        .prix {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #00f3ff;
+            margin-bottom: 20px;
+        }
+
+        .card button {
+            width: 100%;
+            padding: 12px;
+            background: transparent;
+            border: 1px solid #bc13fe;
+            color: #fff;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .card button:hover {
+            background: #bc13fe;
+            box-shadow: 0 0 15px rgba(188, 19, 254, 0.6);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: #06080c;
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        footer span {
+            color: #00f3ff;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">TECH<span>STORE</span></div>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#produits">Produits</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="accueil" class="hero">
+        <div class="badge">NOUVELLE COLLECTION 2026</div>
+        <h1>Upgrade Ton <span>Setup Gaming</span></h1>
+        <p>Matériel pro, claviers mécaniques, souris ultra-légères w accessoires RGB b livraison fi kamel Tounes.</p>
+        <a href="#produits" class="btn-neon">Découvrir le Catalogue</a>
+    </section>
+
+    <!-- PRODUITS -->
+    <h2 id="produits" class="section-title">Nos <span>Best-Sellers</span></h2>
+    <section class="produits">
+        
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=600&q=80" alt="Clavier RGB">
+            <h3>Clavier Mécanique RGB</h3>
+            <p class="desc">Switches Red silencieux, rétroéclairage personnalisable.</p>
+            <div class="prix">145 DT</div>
+            <button onclick="alert('Clavier tzed lel panier!')">Ajouter au Panier</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=600&q=80" alt="Souris Gaming">
+            <h3>Souris Pro Wireless</h3>
+            <p class="desc">Capteur 26000 DPI, poids plume 58g, batterie 70h.</p>
+            <div class="prix">110 DT</div>
+            <button onclick="alert('Souris tzedet lel panier!')">Ajouter au Panier</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=600&q=80" alt="Casque Gamer">
+            <h3>Casque Surround 7.1</h3>
+            <p class="desc">Son immersif, micro anti-bruit détachable.</p>
+            <div class="prix">130 DT</div>
+            <button onclick="alert('Casque tzed lel panier!')">Ajouter au Panier</button>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <p>Contact : <span>contact@techstore.tn</span> | Tél : <span>+216 20 000 000</span></p>
+        <p style="margin-top: 10px;">© 2026 TechStore TN - Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>

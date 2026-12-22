@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation billet</title>
+</head>
+<body>
+    <h1>bienvenu sur notre site</h1>
+    <img src="img.gpj.png" alt="" width="700px" height="300px">
+    <form action="post">
+    <fieldset>
+        <legend>Réservation billet</legend>
+        <label for="">Nom</label>
+        <input type="text" placeholder="Entrez votre Nom svp" required>
+        <label for="">Prénom</label>
+        <input type="text" placeholder="Entrez votre Prénom svp" required>
+        <label for="">E-mail</label>
+        <input type="email" name="" id="" placeholder="contact@gmail.com" pattern="[a-z0-9._%+-]+@gmail.com" title="saisire une adresse Gmail" required>
+        <br>
+        <label for="">Pays de Départ</label>
+        <select name="pays de départ" id="">
+            <optgroup label="Magreb">
+                <option value="Tunis" selected>Tunis</option>
+                <option value="Maroc">Maroc</option>
+            </optgroup>
+        </select>
+        <label for="">Pays de destination</label>
+        <select name="pays de destination" id="">
+            <optgroup label="Europe">
+                <option value="" selected>France</option>
+                <option value="">Italie</option>
+            </optgroup>
+        </select>
+        <br>
+        <label for="">Date de départ</label>
+        <input type="date" name="" id="" placeholder="jj/mm/aaaa">
+        <br>
+        <label for="">Adulte</label>
+        <input type="number" value="1" min="0" max="100">
+        <label for="">Enfants(-12 ans):</label>
+        <input type="number" value="0" min="0" max="100">
+        <label for="">Bébé(-2ans):</label>
+        <input type="number" value="0" min="0" max="100">
+        <br>
+        <input type="submit" value="Envoyer">
+        <input type="reset" value="Anuler">
+
+    </fieldset>
+    </form>
+</body>
+</html>
