@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscription</title>
+  <link rel="stylesheet" href="inscription.css">
+</head>
+<body>
+  <h1 class="titre-page">Inscrivez vous et gagnez un cadeau pour votre enfant!</h1>
+
+  <form method="post" action="">
+    <fieldset>
+      <legend>Inscription</legend>
+
+      <h3 class="sous-titre">A. Parent</h3>
+      <label>Lien de parenté</label>
+      <input type="radio" id="mere" name="lien" value="Mere"> <label for="mere">Mère</label>
+      <input type="radio" id="pere" name="lien" value="Pere"> <label for="pere">Père</label><br>
+
+      <label for="nom">Nom:</label> <input type="text" id="nom" name="nom"><br>
+      <label for="prenom">Prénom:</label> <input type="text" id="prenom" name="prenom"><br>
+      <label for="mail">Mail:</label> <input type="email" id="mail" name="mail"><br>
+      <label for="mdp">Mot de passe:</label> <input type="password" id="mdp" name="mdp"><br>
+
+      <hr>
+
+      <h3 class="sous-titre">B. Votre Bébé</h3>
+      <label>Gémellité:</label>
+      <input type="radio" id="oui" name="gemellite" value="Oui"> <label for="oui">Oui</label>
+      <input type="radio" id="non" name="gemellite" value="Non"> <label for="non">Non</label><br>
+
+      <label>Sexe:</label>
+      <input type="checkbox" id="fille" name="sexe" value="Fille"> <label for="fille">Fille</label>
+      <input type="checkbox" id="garcon" name="sexe" value="Garcon"> <label for="garcon">Garçon</label><br>
+
+      <label for="prenom_bebe">Prénom</label> <input type="text" id="prenom_bebe" name="prenom_bebe">
+      <label for="rang">Rang de naissance du Bébé:</label> <input type="number" id="rang" name="rang" min="1">
+      <label for="total">Nombre totale d'enfant</label> <input type="number" id="total" name="total" min="1"><br>
+
+      <hr>
+
+      <h3 class="sous-titre">C. Autre renseignements</h3>
+      <textarea name="infos" rows="3" cols="30" placeholder="Saisir ici d'autre renseignements"></textarea><br><br>
+
+      <button type="submit">Envoyer</button>
+      <button type="reset">Réinitialiser</button>
+    </fieldset>
+  </form>
+</body>
+</html>

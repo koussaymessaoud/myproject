@@ -1,0 +1,25 @@
+body {
+  background-color: #E3CFD5;
+}
+
+fieldset {
+  width: 40%;
+  margin: auto;
+  border-color: #318CE7;
+  background-color: #CCC;
+}
+
+legend {
+  color: #00F;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.A1 {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.A2 {
+  font-weight: bold;
+}

@@ -1,0 +1,66 @@
+body {
+  background-color: #999;
+  text-align: center; /* ykhalli l-titre w l-taswira yjiw fil-west */
+}
+
+#titre {
+  font-size: 36px;
+  font-weight: bold;
+  font-family: "Lucida Sans Unicode", sans-serif;
+  color: #F00;
+  text-align: center;
+}
+
+img {
+  display: block; /* tji ta7et l-ktiba mouch bjanbha */
+  margin: 15px auto;
+  width: 600px;
+  max-width: 90%;
+}
+
+fieldset {
+  width: 40%;
+  margin: 20px auto;
+  border-color: #990099;
+  background-color: #CCC;
+  text-align: left;
+}
+
+legend {
+  color: #00F;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Ykhalli kol champ / ligne ta7et lokhra b chakl mratteb */
+fieldset label,
+fieldset input,
+fieldset select,
+fieldset button {
+  margin-bottom: 8px;
+}
+
+fieldset input[type="text"],
+fieldset input[type="email"],
+fieldset input[type="date"],
+fieldset input[type="number"],
+fieldset select {
+  display: block;
+  width: 95%;
+  box-sizing: border-box;
+}
+
+.A1 {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.A2 {
+  font-weight: bold;
+  font-style: italic;
+}
+
+#prix {
+  font-weight: bold;
+  color: #F00;
+}

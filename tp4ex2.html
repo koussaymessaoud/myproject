@@ -1,0 +1,37 @@
+<form method="post" action="">
+  <fieldset>
+    <legend>Formulaire</legend>
+
+    <label for="prenom">Prénom</label>
+    <input type="text" id="prenom" name="prenom"><br><br>
+
+    <label for="nom">Nom de famille</label>
+    <input type="text" id="nom" name="nom"><br><br>
+
+    <label for="pseudo">Pseudo</label>
+    <input type="text" id="pseudo" name="pseudo"><br><br>
+
+    <label for="ville">Ville</label>
+    <input type="text" id="ville" name="ville"><br><br>
+
+    <label for="cp">Code postal</label>
+    <input type="text" id="cp" name="cp" maxlength="5"><br><br>
+
+    <label for="liste">Une liste select</label>
+    <select id="liste" name="liste">
+      <optgroup label="Groupe d'option 1">
+        <option value="opt1">Option 1</option>
+        <option value="opt2">Option 2</option>
+      </optgroup>
+      <optgroup label="Groupe d'option 2">
+        <option value="opt3">Option 3</option>
+        <option value="opt4">Option 4</option>
+      </optgroup>
+    </select><br><br>
+
+    <input type="checkbox" id="cgu" name="cgu" required>
+    <label for="cgu">j'accepte les conditions générales d'utilisation et de vente</label><br><br>
+
+    <button type="submit">Envoyer</button>
+  </fieldset>
+</form>

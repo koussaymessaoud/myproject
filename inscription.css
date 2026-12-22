@@ -1,0 +1,38 @@
+body {
+  background-color: rgb(87, 85, 85);
+}
+
+.titre-page {
+  text-align: center;
+  font-size: 24px;
+  color: lime;
+}
+
+fieldset {
+  width: 30%;
+  margin: auto;
+  border-color: olive;
+  background-color: rgb(8, 8, 8);
+}
+
+legend {
+  font-weight: bold;
+  font-size: 24px;
+  color: yellow;
+}
+
+.sous-titre {
+  font-weight: bold;
+  color: white;
+}
+
+hr {
+  border: 1px solid rgb(9, 84, 33);
+  font-weight: bold;
+}
+
+label {
+  font-weight: bold;
+  font-size: 18px;
+  color: aqua;
+}

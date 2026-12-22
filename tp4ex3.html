@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mon premier formulaire HTML5</title>
+</head>
+<body>
+  <h1>Mon premier formulaire HTML5</h1>
+
+  <form action="destination.html" method="post">
+    <fieldset>
+      <legend>Vos données personnelles</legend>
+
+      <label for="nom">Nom</label>
+      <input type="text" id="nom" name="nom" placeholder="Votre nom"><br><br>
+
+      <label for="prenom">Prénom</label>
+      <input type="text" id="prenom" name="prenom"><br><br>
+
+      <label for="naissance">Date de naissance</label>
+      <input type="date" id="naissance" name="naissance"><br><br>
+
+      <fieldset>
+        <legend>Lieu de naissance</legend>
+        <input type="radio" id="tunisie" name="pays_naissance" value="Tunisie">
+        <label for="tunisie">Tunisie</label>
+
+        <input type="radio" id="autre" name="pays_naissance" value="Reste du monde">
+        <label for="autre">Reste du monde</label>
+      </fieldset><br>
+
+      <label for="adresse">Adresse postale</label><br>
+      <textarea id="adresse" name="adresse" rows="2" cols="30"></textarea><br><br>
+
+      <label for="cp">Code postal</label>
+      <input type="number" id="cp" name="cp" min="0" max="99999"><br><br>
+
+      <label for="email">Adresse électronique</label>
+      <input type="email" id="email" name="email" placeholder="Respecter le format d'une @ email"><br><br>
+
+      <label for="url">Page personnelle</label>
+      <input type="url" id="url" name="url"><br><br>
+
+      <label for="tel">Téléphone portable</label>
+      <input type="tel" id="tel" name="tel"><br><br>
+
+      <label for="semestre">Semestre</label>
+      <select id="semestre" name="semestre">
+        <option value="S1">S1</option>
+        <option value="S2" selected>S2</option>
+        <option value="S3">S3</option>
+        <option value="S4">S4</option>
+      </select><br><br>
+
+      <label for="niveau">Niveau en HTML</label>
+      <input type="range" id="niveau" name="niveau" min="0" max="10" step="1"><br><br>
+
+      <fieldset>
+        <legend>Connaissances</legend>
+        <input type="checkbox" id="html" name="connaissances" value="HTML" checked>
+        <label for="html">HTML</label>
+
+        <input type="checkbox" id="css" name="connaissances" value="CSS">
+        <label for="css">CSS</label>
+
+        <input type="checkbox" id="formulaires" name="connaissances" value="formulaires">
+        <label for="formulaires">formulaires</label>
+
+        <input type="checkbox" id="js" name="connaissances" value="JavaScript">
+        <label for="js">JavaScript</label>
+      </fieldset><br>
+
+      <button type="submit">Envoyer</button>
+      <button type="reset">Réinitialiser</button>
+    </fieldset>
+  </form>
+</body>
+</html>
